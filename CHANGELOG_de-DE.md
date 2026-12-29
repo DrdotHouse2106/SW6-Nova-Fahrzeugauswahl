@@ -1,3 +1,6 @@
+# 1.19.2
+- Fahrzeugleiste: Hintergrund und Linie gehen jetzt über die volle Seitenbreite statt am Inhaltsrand abzubrechen
+
 # 1.19.1
 - Kategorie-Überschrift: Zusatz „für <Fahrzeug>“ nur noch auf Kategorien mit Produkt-Listing, nicht auf Shopseiten wie „Vertrag widerrufen“ oder „Rücksendung“
 

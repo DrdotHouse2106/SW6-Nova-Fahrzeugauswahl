@@ -14,7 +14,17 @@ $vs-pill-active-color: var(--vs-pill-active-color, #ffffff) !default;
 .vehicle-switcher {
     background-color: $vs-bar-bg;
     border-bottom: 1px solid $vs-bar-border;
+    // Farbe und Linie über die volle Breite, die Leiste steckt im Container der Kopfzeile
+    border-image-source: linear-gradient(to top, $vs-bar-border 1px, $vs-bar-bg 1px);
+    border-image-slice: 0 fill;
+    border-image-width: 0;
+    border-image-outset: 0 100vmax;
     position: relative;
+
+    // Schwebende Kopfzeile (Nova Theme): nicht über deren Rand hinaus
+    .nova-header-floating.nova-header-fixed & {
+        border-image-source: none;
+    }
 
     &--loading {
         opacity: .6;

@@ -1,3 +1,6 @@
+# 1.19.2
+- Vehicle bar: background and line now span the full page width instead of ending at the content edge
+
 # 1.19.1
 - Category heading: "for <vehicle>" suffix only on product listing categories, not on shop pages such as legal texts
 
